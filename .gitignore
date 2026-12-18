@@ -28,3 +28,9 @@ erl_crash.dump
 
 # Coverage
 cover/
+
+# Release artifacts are built, not authored: `publish-release` writes them here
+# and one `git add -A` after a release is enough to commit 13 MB of build output.
+*.tar.gz
+*.tgz
+*.zip
